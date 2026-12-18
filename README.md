@@ -1,50 +1,15 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5F2ED,100:750D0F&height=180&section=header&text=BASIT%20AHANGER&fontSize=46&fontColor=F2F2F2&fontAlignY=42&desc=Design%20×%20Code&descAlignY=62&descSize=18&descColor=A8A8A8&animation=fadeIn" width="100%"/>
-
-<a href="https://github.com/basitahanger">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=20&duration=3000&pause=1200&color=D8D8D8&center=true&vCenter=true&width=560&lines=2nd-year+CS+%40+NIT+Srinagar;Founder+%2F+OVERTONE+-+design+studio;C%2B%2B+%2F+DSA+%2F+Python;Design+meets+code%2C+usually+on+purpose" alt="Typing SVG" />
-</a>
-
-</div>
-
-<br>
-
-I split my time between compiling code and kerning letterforms ,  sometimes in the same afternoon. This page is mostly the code half. The other half lives at OVERTONE.
-
-<br>
+# About Me:
+**Currently Working On**<br>Building Python projects, developing web applications with Flask, and strengthening my backend development skills.<br><br>**Looking to Collaborate On**<br>Python-based projects, web applications, automation tools, and beginner-friendly open-source contributions.<br><br>**Currently Learning**<br>Data Structures & Algorithms, advanced Python concepts, backend development, and Machine Learning fundamentals.
 
 
-<br>
+## 🌐 Socials:
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/3f5X2nfCK) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/basitahangerr) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-basit-ahanger-b2105036b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohammadbasitahanger@gmail.com) 
 
-### Stack — Build
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat-square&logo=render&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat-square&logo=bootstrap&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat-square&logo=flask&logoColor=white) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=flat-square&logo=jinja&logoColor=black) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat-square&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat-square&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=flat-square&logo=adobe%20illustrator&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat-square&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat-square&logo=scipy&logoColor=%white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=flat-square&logo=selenium&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat-square&logo=notion&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=flat-square&labelColor=171717&logoColor=5cb85c) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=flat-square&logo=prettier&logoColor=black) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=Twilio&logoColor=white)
+# 📊 GitHub Stats:
 
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=basitahanger&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
 
-### Stack — Brand
 
-<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/> <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-
-<br>
-
-![](https://img.shields.io/badge/-0D1117?style=flat-square) ![](https://img.shields.io/badge/-FF5A36?style=flat-square) ![](https://img.shields.io/badge/-F2F2F2?style=flat-square) ![](https://img.shields.io/badge/-A8A8A8?style=flat-square) ![](https://img.shields.io/badge/-1A1A1A?style=flat-square)
-
-<br>
-
-### CURRENTLY WORKING ON
-
-- An AI/ML-based recommendation system for Indian Standards — Hackathon Build
-- Redesigning my Portfolio Site
-- OVERTONE
-- DSA in C++
-
-<br>
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-basit-ahanger-b2105036b)
-[![Instagram](https://img.shields.io/badge/OVERTONE-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/overtone.dept/)
-
-<sub>Srinagar, Kashmir · Building things that compile and things that look good doing it.</sub>
-
-</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
